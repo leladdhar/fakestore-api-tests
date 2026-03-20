@@ -22,6 +22,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/leladdhar/fakestore-api-tests",
+    "accountId": "c96fca67-46c0-4ca4-bf76-904cebb001db"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -147,7 +153,23 @@
       <option name="project" value="LOCAL" />
       <updated>1773999554960</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="API Testing for FakeStore API tests">
+      <option name="closed" value="true" />
+      <created>1773999764266</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1773999764266</updated>
+    </task>
+    <task id="LOCAL-00003" summary="API Testing for FakeStore API tests">
+      <option name="closed" value="true" />
+      <created>1773999956511</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1773999956511</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
